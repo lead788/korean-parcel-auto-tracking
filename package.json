@@ -1,0 +1,52 @@
+{
+  "name": "korean-parcel-auto-tracking",
+  "version": "1.0.0",
+  "description": "운송장 번호만으로 운송사를 자동으로 찾아 배송 상태를 조회하는 Node.js 라이브러리 | Track Korean parcels from the waybill number alone, with automatic carrier detection.",
+  "keywords": [
+    "korean",
+    "korea",
+    "parcel-tracking",
+    "delivery-tracking",
+    "carrier-detection",
+    "택배조회",
+    "배송조회",
+    "운송장조회",
+    "택배자동조회",
+    "송장번호",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/parcel_tracking_auto?utm_source=npm&utm_medium=lib&utm_campaign=korean-parcel-auto-tracking",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-parcel-auto-tracking.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-parcel-auto-tracking/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
