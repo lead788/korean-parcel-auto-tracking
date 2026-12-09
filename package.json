@@ -1,6 +1,6 @@
 {
   "name": "korean-parcel-auto-tracking",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "운송장 번호만으로 운송사를 자동으로 찾아 배송 상태를 조회하는 Node.js 라이브러리 | Track Korean parcels from the waybill number alone, with automatic carrier detection.",
   "keywords": [
     "korean",
